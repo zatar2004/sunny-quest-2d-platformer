@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c1ae841960c90544a0e504648434339, type: 3}
+  m_Name: UiSkin
+  m_EditorClassIdentifier: Game.Runtime::Sunny.UI.UiSkin
+  panel: {fileID: -5993112012373322873, guid: a149a0ff104a9214ca7157709c65e442, type: 3}
+  button: {fileID: 2530564911472380330, guid: 1f4d637b72089d941a6a5a595c06931c, type: 3}
+  buttonSelected: {fileID: 4262087384992194629, guid: 5bceadc85b35de04e840897ef58fd887, type: 3}
+  cursor: {fileID: 6554736390298987251, guid: 470758fc9f72e724fa35e5ed6a45ac37, type: 3}
+  white: {fileID: 4966732595609684114, guid: 5cf02b1f19e75ee46b817075bafb9e37, type: 3}
+  lifeRows:
+  - {fileID: 1784523342, guid: 94425870c8230704b82081a9ff019014, type: 3}
+  - {fileID: 39339730, guid: 94425870c8230704b82081a9ff019014, type: 3}
+  - {fileID: 1470850011, guid: 94425870c8230704b82081a9ff019014, type: 3}
+  - {fileID: -8355878931891455547, guid: 94425870c8230704b82081a9ff019014, type: 3}
+  trophies:
+  - {fileID: 1207217674131333511, guid: d92d16bcc961783499589c465218a414, type: 3}
+  - {fileID: 3524677910484106014, guid: 59f64557bf913914bb44c25a339a641c, type: 3}
+  - {fileID: -7274801519444270919, guid: 7222ef4058e425f42929d7076215de3e, type: 3}
+  - {fileID: -6494094384841270361, guid: 3323555744816914b8bcad10fd6ac7c2, type: 3}
+  starSlot: {fileID: 3028507543236505324, guid: 6b89366fb0d493440b496b88dd7e56ba, type: 3}
+  star: {fileID: 4815476061570213978, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  gem: {fileID: -8707133783163546048, guid: 0d3e89cfcd5e8124f85e2dbb9a312ec7, type: 3}
+  carrot: {fileID: 2950869812727453837, guid: 4cd4a835946f5f848a2a1fe0d226c4f4, type: 3}
+  irisMaterial: {fileID: 2100000, guid: 767cf5ec24ef3b54385e43e52b758892, type: 2}

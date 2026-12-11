@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e86691eef68a884b96fff1751b63ad3, type: 3}
+  m_Name: AudioBank
+  m_EditorClassIdentifier: Game.Runtime::Sunny.Audio.AudioBank
+  sfx:
+  - {fileID: 8300000, guid: e2252da5f8beba842bb3dd248e26809e, type: 3}
+  - {fileID: 8300000, guid: 930c3d107070cf54db8569def380298c, type: 3}
+  - {fileID: 8300000, guid: 679e99c4b0d435e46a9a5e762ef4d1f6, type: 3}
+  - {fileID: 8300000, guid: 644a64df874e5d842995331e347a27a4, type: 3}
+  - {fileID: 8300000, guid: 04911099d29ef63429fca9524ebf4094, type: 3}
+  - {fileID: 8300000, guid: 91cc9ea550963844ebeddc9947e24c2e, type: 3}
+  - {fileID: 8300000, guid: fc960bd3021d19d4d80b762196174a61, type: 3}
+  - {fileID: 8300000, guid: 19216b9e3c74b0e409fbcb2f31c53294, type: 3}
+  - {fileID: 8300000, guid: a922f925bfbcbcc48a51b158b3c8aa4c, type: 3}
+  - {fileID: 8300000, guid: bff4da6e3f8aab448ad72a959d1cfdf8, type: 3}
+  - {fileID: 8300000, guid: da0a8cdbe83c6ae49bcb3f2a5eef174a, type: 3}
+  - {fileID: 8300000, guid: 190179bcf9f3a2746a341e1409fd4038, type: 3}
+  - {fileID: 8300000, guid: 578aed5d1c340d645a8d4ae233237c98, type: 3}
+  - {fileID: 8300000, guid: 2be678aec08909f438f1f90c175ad624, type: 3}
+  - {fileID: 8300000, guid: ad5e57d78acb25a4ba0731198b261f5b, type: 3}
+  - {fileID: 8300000, guid: 92c65cc3992102a4f87dd12cd0226b82, type: 3}
+  - {fileID: 8300000, guid: dc1a552487be0f24a9b17694fd2d8fc4, type: 3}
+  - {fileID: 8300000, guid: 0c2aee82a088be246a34c1a370dc21ff, type: 3}
+  - {fileID: 8300000, guid: 25f0fb68c82ddc448bd2ac7996be94c6, type: 3}
+  - {fileID: 8300000, guid: c3825601ea59b94408e332ebd1eddab7, type: 3}
+  - {fileID: 8300000, guid: 9d93934681b2ca44789afa94546cb6c6, type: 3}
+  - {fileID: 8300000, guid: 6ea2ffd6469c5b5438945039b53e2f33, type: 3}
+  titleMusic: {fileID: 8300000, guid: a098a08b82d14414ab60477ac925e881, type: 3}
+  levelMusic: {fileID: 8300000, guid: a098a08b82d14414ab60477ac925e881, type: 3}
+  winMusic: {fileID: 0}

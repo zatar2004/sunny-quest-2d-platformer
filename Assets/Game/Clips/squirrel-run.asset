@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84c48f4ea1672224fa0b29708c4c8703, type: 3}
+  m_Name: squirrel-run
+  m_EditorClassIdentifier: Game.Runtime::Sunny.Animation.SpriteClip
+  frames:
+  - {fileID: -4463085158014032578, guid: 151d6e12ebf618e4e8acbf715542eddf, type: 3}
+  - {fileID: -2105740188347821018, guid: 151d6e12ebf618e4e8acbf715542eddf, type: 3}
+  - {fileID: 494950146761251971, guid: 151d6e12ebf618e4e8acbf715542eddf, type: 3}
+  - {fileID: 1550870354572606193, guid: 151d6e12ebf618e4e8acbf715542eddf, type: 3}
+  - {fileID: 9124582163659301440, guid: 151d6e12ebf618e4e8acbf715542eddf, type: 3}
+  - {fileID: 8872079622556184741, guid: 151d6e12ebf618e4e8acbf715542eddf, type: 3}
+  fps: 14
+  loop: 1

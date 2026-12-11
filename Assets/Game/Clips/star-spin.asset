@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84c48f4ea1672224fa0b29708c4c8703, type: 3}
+  m_Name: star-spin
+  m_EditorClassIdentifier: Game.Runtime::Sunny.Animation.SpriteClip
+  frames:
+  - {fileID: 4815476061570213978, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  - {fileID: 3999761062471549324, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  - {fileID: -3497892727927865473, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  - {fileID: 6504763747683324272, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  - {fileID: -4570688628630608616, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  - {fileID: 327257831, guid: c3d53e3aa27af93479711afc163bb416, type: 3}
+  fps: 10
+  loop: 1

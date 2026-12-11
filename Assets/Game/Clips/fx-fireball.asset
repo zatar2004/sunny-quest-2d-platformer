@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84c48f4ea1672224fa0b29708c4c8703, type: 3}
+  m_Name: fx-fireball
+  m_EditorClassIdentifier: Game.Runtime::Sunny.Animation.SpriteClip
+  frames:
+  - {fileID: 5353841184698615464, guid: f290367ee91a3be4fb6059ac13ce4e8a, type: 3}
+  - {fileID: 750297706712597742, guid: f290367ee91a3be4fb6059ac13ce4e8a, type: 3}
+  - {fileID: -8127487528002223245, guid: f290367ee91a3be4fb6059ac13ce4e8a, type: 3}
+  - {fileID: -3915765450054648673, guid: f290367ee91a3be4fb6059ac13ce4e8a, type: 3}
+  - {fileID: 342106534826215554, guid: f290367ee91a3be4fb6059ac13ce4e8a, type: 3}
+  fps: 14
+  loop: 1

@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 718fccecaa526814db34d5ce230b5f05, type: 3}
+  m_Name: ClassicTheme
+  m_EditorClassIdentifier: Game.Runtime::Sunny.Level.LevelTheme
+  ground:
+  - {fileID: -5587653796134901919, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -4827537604736492380, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -7967309640338825673, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -163361939, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 605489267, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 2104920385, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -22236369, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1247248257, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 1675329321, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  fillVariants:
+  - {fileID: -421394663, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  slopeTops:
+  - {fileID: 0}
+  - {fileID: -1678353729, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1739802433, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 5547708042039842948, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -6017339223957375553, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 6732870910531023, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -6831599063569703212, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  slopeUnders:
+  - {fileID: 0}
+  - {fileID: -1184683040, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1860231641, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 1938654553, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -590212329, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 393681641, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 1967731993, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  oneWayLeft: {fileID: -1572668576, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  oneWayMid: {fileID: 1062110636, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  oneWayRight: {fileID: 2071499251, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  ladder: {fileID: -533884243, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  grassTufts:
+  - {fileID: -872868014, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 1900399491, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  sky: {fileID: -4571828015118065507, guid: b6587f0dffd2eba46b984097b3fac615, type: 3}
+  hills: {fileID: -5348974160857761915, guid: 4a8372ca3cc1bb648a3a8ce780b65907, type: 3}
+  caveBack: {fileID: 974628736, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  caveBackVariants:
+  - {fileID: 1003904962, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1290873341, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -387465642, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -893322679, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  caveFloorMoss:
+  - {fileID: 233275236, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 612747828, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1485876457, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  stalactite:
+  - {fileID: -407334942, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1005090387, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  hangingVine:
+  - {fileID: 1094647006, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1600795452, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 129143528, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  torch: {fileID: 287540232, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  ruinDoor:
+  - {fileID: -1938203203, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -383899295, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: -1949160443, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 772086621, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 1744441447, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  - {fileID: 2076455728, guid: 457dc6b963404ea4ab12c4d4ac76a20e, type: 3}
+  flowers:
+  - {fileID: -3572469339857950141, guid: a4eae581baa24fb44b4ba104d3af2b3e, type: 3}
+  - {fileID: 6439594289986144359, guid: b9303559c0b0e334aa3508bbbaab8ab6, type: 3}
+  - {fileID: -3998536895763289073, guid: b9e7b1535156f5842b9f2603918cb14e, type: 3}
+  - {fileID: -87124563223330546, guid: 0ea8cb88ccf4a2d45ae85b9a0b585cff, type: 3}
+  - {fileID: 1582710836697571557, guid: 36c4c19ea963a534fb8fbd9267463e4a, type: 3}
+  ferns:
+  - {fileID: 4581766911396104604, guid: f88d3b7a5b3259747b77ece8cb09ad7f, type: 3}
+  - {fileID: 5967425873637223796, guid: e6dd35f4bab7b8f408bad73b0c06628e, type: 3}
+  caveProps:
+  - {fileID: 6705067628321220605, guid: f6d494a1f581d37499e956d9c6ac5437, type: 3}
+  skyColor: {r: 0.30588236, g: 0.87058824, b: 0.972549, a: 1}
+  music: {fileID: 8300000, guid: a098a08b82d14414ab60477ac925e881, type: 3}

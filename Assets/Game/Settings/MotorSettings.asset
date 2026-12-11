@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce78a75b0a040f1429f2cf62f465a085, type: 3}
+  m_Name: MotorSettings
+  m_EditorClassIdentifier: Game.Runtime::Sunny.Player.MotorSettings
+  maxRun: 9
+  groundAccel: 90
+  groundDecel: 110
+  airAccel: 60
+  jumpHeight: 4.2
+  timeToApex: 0.38
+  fallGravityMul: 1.6
+  maxFall: 22
+  jumpCutMul: 0.5
+  coyote: 0.1
+  jumpBuffer: 0.12
+  dashSpeed: 18
+  dashTime: 0.15
+  dashCooldown: 0.4
+  airDashes: 1
+  stompBounce: 14
+  climbSpeed: 5
